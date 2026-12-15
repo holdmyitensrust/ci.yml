@@ -1,0 +1,12 @@
+{
+  "hold_my_items.setting.enabled": "Mostrar os braços",
+  "hold_my_items.setting.off_hand": "Mostrar o braço da mão secundária quando vazia",
+  "hold_my_items.setting.offset_x": "Posição do braço: para os lados",
+  "hold_my_items.setting.offset_y": "Posição do braço: para cima / para baixo",
+  "hold_my_items.setting.offset_z": "Posição do braço: para frente / para trás",
+  "hold_my_items.setting.pitch": "Inclinação do braço: cima / baixo (graus)",
+  "hold_my_items.setting.yaw": "Inclinação do braço: para dentro / para fora (graus)",
+  "hold_my_items.setting.roll": "Giro do braço (graus)",
+  "hold_my_items.setting.scale": "Tamanho do braço",
+  "hold_my_items.setting.sway": "Intensidade do movimento"
+}
