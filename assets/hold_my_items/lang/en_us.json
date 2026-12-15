@@ -1,0 +1,12 @@
+{
+  "hold_my_items.setting.enabled": "Show arms",
+  "hold_my_items.setting.off_hand": "Show the off-hand arm when empty",
+  "hold_my_items.setting.offset_x": "Arm position: sideways",
+  "hold_my_items.setting.offset_y": "Arm position: up / down",
+  "hold_my_items.setting.offset_z": "Arm position: forward / back",
+  "hold_my_items.setting.pitch": "Arm tilt: up / down (degrees)",
+  "hold_my_items.setting.yaw": "Arm tilt: inwards / outwards (degrees)",
+  "hold_my_items.setting.roll": "Arm roll (degrees)",
+  "hold_my_items.setting.scale": "Arm size",
+  "hold_my_items.setting.sway": "Movement strength"
+}
