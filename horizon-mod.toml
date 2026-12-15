@@ -1,0 +1,16 @@
+id = "hold_my_items"
+name = "Hold My Items"
+version = "0.1.0"
+description = "Shows your arms in first person, holding what you hold. Position, tilt and size are set in Options > Mods."
+authors = []
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
+# To build as a sandboxed WebAssembly mod instead, remove [native], add `[package.metadata.horizon] sdk = "..."` to Cargo.toml, and run `cargo horizon-mod build --wasm`.
+api = "0.2"
+side = "client"
+# registries: "May add blocks, items, mob effects and entity types to your worlds".
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "f1bb66f353cf67f2aa4665293fc75c8d91186fc7"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
